@@ -1,0 +1,14 @@
+node_modules/
+dist/
+target/
+app/src-tauri/gen/
+__pycache__/
+*.wav
+*.part
+.DS_Store
+
+# working files from a run
+/scenes/
+/frames_twopass/
+/scene_times.txt
+/results_twopass.json
